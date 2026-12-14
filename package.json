@@ -47,7 +47,7 @@
     "#lib/*": "./src/lib/*"
   },
   "dependencies": {
-    "chart.js": "^4.6.2",
+    "chart.js": "^4.6.3",
     "chartjs-adapter-moment": "^1.0.1",
     "chartjs-plugin-trendline": "^3.3.2",
     "dayjs": "^1.11.23",
